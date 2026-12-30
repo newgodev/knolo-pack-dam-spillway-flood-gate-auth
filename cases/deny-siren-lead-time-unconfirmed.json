@@ -1,0 +1,31 @@
+{
+  "caseId": "deny-siren-lead-time-unconfirmed",
+  "expectedVerdict": "DENY_DOWNSTREAM_SIREN_UNCONFIRMED",
+  "gateId": "GATE-04",
+  "inflowCms": 850,
+  "inflowSensorAgeSeconds": 30,
+  "requestedDischargeCms": 850,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-104",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-208",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 8,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 244.0,
+      "ageSeconds": 18,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 244.02,
+      "ageSeconds": 19,
+      "status": "ONLINE"
+    }
+  ]
+}

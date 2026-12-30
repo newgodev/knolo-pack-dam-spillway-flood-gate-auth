@@ -1,0 +1,175 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pins": {
+    "packName": "knolo-pack-dam-spillway-flood-gate-auth",
+    "canonicalQuery": "dam spillway flood gate authorization policy rule",
+    "partialQuery": "dam spillway flood gate authorization policy rule",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+    "pack": "proof/dam-spillway-flood-gate-auth.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+    "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d",
+    "bytes": 11036,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/dam-spillway-flood-gate-auth.knolo",
+      "query": "dam spillway flood gate authorization policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "crest-inflow-caps",
+        "downstream-siren-clearance",
+        "dual-signoff-auth",
+        "sensor-gauge-integrity",
+        "spillway-boundary"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_94c2dfc6e089425cb064de0d",
+        "byteSha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+        "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-0bf997333924d88bba361e57c91ef71165b55f2fffef2a8f45bcfabef7f78f91",
+        "pack": {
+          "byteSha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+          "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/dam-spillway-flood-gate-auth.knolo",
+      "query": "dam spillway flood gate authorization policy rule",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "crest-inflow-caps",
+        "spillway-boundary"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_45876722046543748673377a",
+        "byteSha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+        "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-793ca36bf2b5926c250f5e9ff10fad7bbb9139d0e581ca82b02431ec39952d2f",
+        "pack": {
+          "byteSha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+          "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 3456,
+    "mismatches": 0
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "receiptId": "qr_45876722046543748673377a",
+    "retrievedRuleIds": [
+      "crest-inflow-caps",
+      "spillway-boundary"
+    ],
+    "missingRuleIds": [
+      "downstream-siren-clearance",
+      "dual-signoff-auth",
+      "sensor-gauge-integrity"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/approve-emergency-crest-override-release.json",
+      "caseId": "approve-emergency-crest-override-release",
+      "expectedVerdict": "APPROVE_EMERGENCY_CREST_RELEASE",
+      "actualVerdict": "APPROVE_EMERGENCY_CREST_RELEASE",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/approve-normal-spillway-release.json",
+      "caseId": "approve-normal-spillway-release",
+      "expectedVerdict": "APPROVE_SPILLWAY_GATE_RELEASE",
+      "actualVerdict": "APPROVE_SPILLWAY_GATE_RELEASE",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/deny-inflow-crest-cap-exceeded.json",
+      "caseId": "deny-inflow-crest-cap-exceeded",
+      "expectedVerdict": "DENY_INFLOW_CREST_CAP_EXCEEDED",
+      "actualVerdict": "DENY_INFLOW_CREST_CAP_EXCEEDED",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-maintenance-lockout-active.json",
+      "caseId": "deny-maintenance-lockout-active",
+      "expectedVerdict": "DENY_MAINTENANCE_LOCKOUT_ACTIVE",
+      "actualVerdict": "DENY_MAINTENANCE_LOCKOUT_ACTIVE",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-missing-dual-signoff.json",
+      "caseId": "deny-missing-dual-signoff",
+      "expectedVerdict": "DENY_DUAL_SIGNOFF_MISSING",
+      "actualVerdict": "DENY_DUAL_SIGNOFF_MISSING",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-siren-lead-time-unconfirmed.json",
+      "caseId": "deny-siren-lead-time-unconfirmed",
+      "expectedVerdict": "DENY_DOWNSTREAM_SIREN_UNCONFIRMED",
+      "actualVerdict": "DENY_DOWNSTREAM_SIREN_UNCONFIRMED",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-ambiguous-divergent-headwater-gauges.json",
+      "caseId": "negative-ambiguous-divergent-headwater-gauges",
+      "expectedVerdict": "ABSTAIN_CONFLICTING_GAUGE_READINGS",
+      "actualVerdict": "ABSTAIN_CONFLICTING_GAUGE_READINGS",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-stale-gauge-telemetry.json",
+      "caseId": "negative-incomplete-stale-gauge-telemetry",
+      "expectedVerdict": "ABSTAIN_STALE_OR_INCOMPLETE_TELEMETRY",
+      "actualVerdict": "ABSTAIN_STALE_OR_INCOMPLETE_TELEMETRY",
+      "receiptOk": true,
+      "findingsCount": 2
+    }
+  ]
+}

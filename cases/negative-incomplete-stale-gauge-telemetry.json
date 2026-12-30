@@ -1,0 +1,31 @@
+{
+  "caseId": "negative-incomplete-stale-gauge-telemetry",
+  "expectedVerdict": "ABSTAIN_STALE_OR_INCOMPLETE_TELEMETRY",
+  "gateId": "GATE-07",
+  "inflowCms": 950,
+  "inflowSensorAgeSeconds": 20,
+  "requestedDischargeCms": 950,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-107",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-211",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 20,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 244.5,
+      "ageSeconds": 420,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 244.52,
+      "ageSeconds": 18,
+      "status": "ONLINE"
+    }
+  ]
+}

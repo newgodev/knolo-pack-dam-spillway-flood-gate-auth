@@ -1,0 +1,31 @@
+{
+  "caseId": "deny-inflow-crest-cap-exceeded",
+  "expectedVerdict": "DENY_INFLOW_CREST_CAP_EXCEEDED",
+  "gateId": "GATE-05",
+  "inflowCms": 1000,
+  "inflowSensorAgeSeconds": 20,
+  "requestedDischargeCms": 1350,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-105",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-209",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 20,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 246.2,
+      "ageSeconds": 15,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 246.25,
+      "ageSeconds": 16,
+      "status": "ONLINE"
+    }
+  ]
+}

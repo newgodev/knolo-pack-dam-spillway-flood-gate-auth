@@ -1,0 +1,31 @@
+{
+  "caseId": "deny-missing-dual-signoff",
+  "expectedVerdict": "DENY_DUAL_SIGNOFF_MISSING",
+  "gateId": "GATE-03",
+  "inflowCms": 900,
+  "inflowSensorAgeSeconds": 20,
+  "requestedDischargeCms": 900,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-103",
+  "controlRoomOperatorAuth": false,
+  "controlRoomOperatorId": "",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 25,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 243.5,
+      "ageSeconds": 22,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 243.55,
+      "ageSeconds": 25,
+      "status": "ONLINE"
+    }
+  ]
+}

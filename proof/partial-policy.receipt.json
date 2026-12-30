@@ -1,0 +1,133 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+    "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_45876722046543748673377a",
+    "createdAt": "2026-12-30T09:49:19.517Z",
+    "imageId": "dam-spillway-flood-gate-auth",
+    "byteSha256": "a56ce57efee2b94e37585861520a23352155ff997be28d0f49c55d9518c0efcf",
+    "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d",
+    "query": "dam spillway flood gate authorization policy rule",
+    "match": "all",
+    "hitCount": 2,
+    "durationMs": 9,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 2,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "dam",
+              "phrase": false
+            },
+            {
+              "text": "spillway",
+              "phrase": false
+            },
+            {
+              "text": "flood",
+              "phrase": false
+            },
+            {
+              "text": "gate",
+              "phrase": false
+            },
+            {
+              "text": "authorization",
+              "phrase": false
+            },
+            {
+              "text": "policy",
+              "phrase": false
+            },
+            {
+              "text": "rule",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-0da367d2ac77f03806f1fd766ceda89e19bbc41ccf8facb3e6802538f012c4a4",
+      "hits": [
+        {
+          "objectId": "sha256-2d3e1798658b51eadca41d2d1c1d8807c219ad409a0b4870a85fb4f8c122bc7c",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a3fad46c89c45ee02f11dc18ed8a253ac5d2c54d356ef8de292a78146bdfcd16",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-cf0cff259466ff66c97c4e9bb178874b8a0a05f8334fdb51c33905238183301f"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-8098e538476e9020a305cd028b8c57dd66cbcc7cbdb5c8bbb6ea218918c7512d",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-0da367d2ac77f03806f1fd766ceda89e19bbc41ccf8facb3e6802538f012c4a4",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-2d3e1798658b51eadca41d2d1c1d8807c219ad409a0b4870a85fb4f8c122bc7c",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-a3fad46c89c45ee02f11dc18ed8a253ac5d2c54d356ef8de292a78146bdfcd16",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-53c7f85324f9639682e4f81e5e75c051f9139099f3c4bd1648e192b52259aa33"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-2d3e1798658b51eadca41d2d1c1d8807c219ad409a0b4870a85fb4f8c122bc7c",
+        "start": 0,
+        "end": 1392
+      },
+      {
+        "objectId": "sha256-a3fad46c89c45ee02f11dc18ed8a253ac5d2c54d356ef8de292a78146bdfcd16",
+        "start": 0,
+        "end": 1459
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "caseId": "negative-ambiguous-divergent-headwater-gauges",
+  "expectedVerdict": "ABSTAIN_CONFLICTING_GAUGE_READINGS",
+  "gateId": "GATE-08",
+  "inflowCms": 950,
+  "inflowSensorAgeSeconds": 20,
+  "requestedDischargeCms": 950,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-108",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-212",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 20,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 244.2,
+      "ageSeconds": 12,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 244.95,
+      "ageSeconds": 14,
+      "status": "ONLINE"
+    }
+  ]
+}

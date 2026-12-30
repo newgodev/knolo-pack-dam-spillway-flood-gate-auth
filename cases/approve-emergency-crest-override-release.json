@@ -1,0 +1,31 @@
+{
+  "caseId": "approve-emergency-crest-override-release",
+  "expectedVerdict": "APPROVE_EMERGENCY_CREST_RELEASE",
+  "gateId": "GATE-02",
+  "inflowCms": 1200,
+  "inflowSensorAgeSeconds": 18,
+  "requestedDischargeCms": 1650,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-102",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-205",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 30,
+  "downstreamZoneOccupied": true,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 250.4,
+      "ageSeconds": 10,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 250.5,
+      "ageSeconds": 12,
+      "status": "ONLINE"
+    }
+  ]
+}

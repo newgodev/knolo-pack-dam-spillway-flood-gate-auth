@@ -1,0 +1,31 @@
+{
+  "caseId": "deny-maintenance-lockout-active",
+  "expectedVerdict": "DENY_MAINTENANCE_LOCKOUT_ACTIVE",
+  "gateId": "GATE-06",
+  "inflowCms": 700,
+  "inflowSensorAgeSeconds": 15,
+  "requestedDischargeCms": 700,
+  "gateMaintenanceLockout": true,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-106",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-210",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 25,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 242.1,
+      "ageSeconds": 12,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 242.15,
+      "ageSeconds": 14,
+      "status": "ONLINE"
+    }
+  ]
+}

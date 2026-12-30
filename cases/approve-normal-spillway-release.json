@@ -1,0 +1,31 @@
+{
+  "caseId": "approve-normal-spillway-release",
+  "expectedVerdict": "APPROVE_SPILLWAY_GATE_RELEASE",
+  "gateId": "GATE-01",
+  "inflowCms": 1000,
+  "inflowSensorAgeSeconds": 25,
+  "requestedDischargeCms": 1100,
+  "gateMaintenanceLockout": false,
+  "chiefHydrologistAuth": true,
+  "chiefHydrologistId": "HYD-101",
+  "controlRoomOperatorAuth": true,
+  "controlRoomOperatorId": "OPS-204",
+  "downstreamSirenConfirmed": true,
+  "sirenLeadTimeMinutes": 20,
+  "downstreamZoneOccupied": false,
+  "evacuationCleared": true,
+  "gauges": [
+    {
+      "gaugeId": "HW-NORTH",
+      "elevationMeters": 244.8,
+      "ageSeconds": 15,
+      "status": "ONLINE"
+    },
+    {
+      "gaugeId": "HW-SOUTH",
+      "elevationMeters": 244.85,
+      "ageSeconds": 20,
+      "status": "ONLINE"
+    }
+  ]
+}
